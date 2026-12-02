@@ -1,4 +1,4 @@
-# 梁晓声 · 家族史写作与思维操作系统 (`liang-xiaosheng-perspective`)
+# 梁晓声 · 家族史写作与思维系统 (`liang-xiaosheng-perspective`)
 
 > 「可怜是俯视意味的。怜悯是相同感受的人们之间相互的不言而喻。」—— 梁晓声《人间清醒·人性薄处的记忆》
 
