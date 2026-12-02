@@ -1,0 +1,7 @@
+# Never commit copyrighted source books or local OS files
+references/sources/
+.DS_Store
+*.epub
+*.pdf
+*.mobi
+.last-update-check
